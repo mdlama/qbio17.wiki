@@ -7,8 +7,9 @@
   * [R for Data Science](http://r4ds.had.co.nz/)
 * Tools
   * [Jupyter Notebooks]()
-  * [RMarkdown]()
+  * RMarkdown
     * [learnr](https://rstudio.github.io/learnr/)
+    * [tutorial](https://github.com/datacamp/tutorial)
   * [flexdashboard](http://rmarkdown.rstudio.com/flexdashboard/)
     * [Storyboards](http://rmarkdown.rstudio.com/flexdashboard/using.html#storyboards)
     * [Storyboard - Widget Showcase](https://beta.rstudioconnect.com/jjallaire/htmlwidgets-showcase-storyboard/htmlwidgets-showcase-storyboard.html)
