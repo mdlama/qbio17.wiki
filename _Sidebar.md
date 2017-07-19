@@ -6,7 +6,8 @@
   * [tryr.codeschool](http://tryr.codeschool.com/)
   * [R for Data Science](http://r4ds.had.co.nz/)
 * Tools
-  * [Jupyter Notebooks]()
+  * RStudio
+  * Jupyter Notebooks
   * RMarkdown
     * [learnr](https://rstudio.github.io/learnr/)
     * [tutorial](https://github.com/datacamp/tutorial)
